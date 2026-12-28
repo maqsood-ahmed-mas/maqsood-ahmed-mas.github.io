@@ -1,21 +1,87 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Maqsood Ahmed | Engineering Portfolio</title><meta name="description" content="BME Computer Science Engineering student and former SUPARCO Sub-Engineer in Budapest. Mechanical engineering, C programming and cybersecurity.">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#142744;background:#fafbf9;font:1rem/1.6 'Segoe UI',Arial,sans-serif;--accent:#1256b7;--line:1px solid #cdd7de}header,main,section,footer{padding-inline:max(6vw,(100vw - 1200px)/2)}header,nav,.links{display:flex;align-items:center;gap:clamp(16px,3vw,44px)}header{justify-content:space-between;padding-block:22px;border-bottom:var(--line)}a{color:inherit;text-underline-offset:5px;font-weight:600}a:hover{color:var(--accent)}header a,.links a{text-decoration:none}.logo{font-weight:800;font-size:1.75rem;letter-spacing:-.08em}span,small{color:var(--accent)}main{display:grid;grid-template-columns:1.12fr 1fr;gap:6vw;align-items:center;padding-block:clamp(48px,6vw,95px)}small{font-size:.875rem;letter-spacing:.09em;text-transform:uppercase;font-weight:650}h1,h2,h3{line-height:1.06;letter-spacing:-.05em;margin:0}h1{font-size:clamp(66px,8.5vw,120px);margin:18px 0 26px;letter-spacing:-.075em}p{color:#40536a;max-width:65ch;margin:0 0 16px}main p{font-size:clamp(18px,1.52vw,22px);max-width:43ch}figure{margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:20px;background:#dbe4ee}img{width:100%;height:100%;object-fit:cover;display:block}.links{gap:12px;flex-wrap:wrap;margin-top:30px}.links a{padding:12px 19px;border:1px solid #b1c2d5;border-radius:9px}.links a:first-child{background:var(--accent);color:white;border-color:transparent}.links a:hover{background:#122743;color:white}section,footer{padding-block:clamp(52px,7vw,100px)}#suparco{background:#e8f0f8}h2{font-size:clamp(38px,5vw,70px);margin:12px 0 42px;max-width:22ch}h3{font-size:clamp(23px,2.1vw,32px);letter-spacing:-.035em}.row{display:grid;grid-template-columns:37% 1fr;gap:6vw;border-top:var(--line);padding:32px 0}.row p:last-child{margin:0}.row small{display:block;margin-top:12px;letter-spacing:.02em;text-transform:none;font-size:1rem}strong{color:#142744}footer{background:#122743;color:white}footer p{color:#dce7f1}footer a{overflow-wrap:anywhere}footer nav{flex-wrap:wrap;margin-top:28px}footer a:hover{color:#a7d6ff}
-@media(max-width:760px){header{gap:12px;flex-wrap:wrap;padding-block:14px}nav{gap:14px;font-size:.9rem}.logo{font-size:1.45rem}main,.row{grid-template-columns:1fr;gap:22px}main{padding-block:36px}h1{font-size:18vw}.links a{font-size:.9rem;padding:11px 14px}figure{aspect-ratio:1/1;max-width:480px}img{object-position:center 32%}.row{padding-block:24px}h2{margin-bottom:26px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{header,.links,footer a:last-child{display:none}main,section,footer{padding:10px 0}main{grid-template-columns:2fr 1fr}h1,h2{font-size:26px;margin:10px 0}h3{font-size:16px}.row{padding:12px 0;break-inside:avoid}body,main p,.row small{font-size:10pt}#computing{break-before:page}footer,footer p{background:white;color:black}}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maqsood Ahmed | Computer Science Engineering at BME</title>
+<meta name="description" content="Budapest-based computer science engineering student and former SUPARCO Sub-Engineer. Explore my C programs, CNC project and cybersecurity training.">
+<meta property="og:title" content="Maqsood Ahmed | Engineering Portfolio"><meta property="og:description" content="From CNC machining at SUPARCO to C programming at BME. Open to internships in cybersecurity and software engineering."><meta property="og:type" content="website"><meta property="og:image" content="https://maqsood-ahmed-mas.github.io/portrait.png"><meta property="og:url" content="https://maqsood-ahmed-mas.github.io/">
+<style>*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body{margin:0;color:#122541;background:#fbfcfe;font:1rem/1.6 'Segoe UI',Arial,sans-serif;--blue:#174fcc;--line:1px solid #d5deeb}
+header,main,section,footer{padding-inline:max(6vw,(100vw - 1180px)/2)}
+header,nav,.actions{display:flex;align-items:center;gap:clamp(18px,3vw,42px)}
+header{justify-content:space-between;padding-block:19px;border-bottom:var(--line)}
+a{font-weight:600;color:var(--blue);text-underline-offset:5px}
+a:hover{text-decoration:underline}
+nav a,.actions a,header a{text-decoration:none;color:inherit}
+.brand{font-weight:800;font-size:1.75rem;letter-spacing:-.08em}
+span,small{color:var(--blue)}
+main{display:grid;grid-template-columns:1.24fr 1fr;gap:6vw;align-items:center;padding-block:clamp(42px,5.5vw,84px)}
+small{font-size:.875rem;letter-spacing:.085em;text-transform:uppercase;font-weight:650}
+h1,h2,h3{line-height:1.07;letter-spacing:-.045em;margin:0}
+h1{font-size:clamp(64px,8.4vw,112px);letter-spacing:-.075em;line-height:.91;margin:21px 0 28px}
+p{color:#40536a;max-width:64ch;margin:0 0 16px}
+main p{font-size:clamp(18px,1.42vw,21px);max-width:46ch}
+main strong{display:block;font-size:clamp(19px,1.75vw,26px);letter-spacing:-.03em;line-height:1.3;margin-bottom:16px}
+img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block}
+.actions{gap:12px;flex-wrap:wrap;margin-top:27px}
+.actions a,header nav a:last-child{padding:12px 20px;border:1px solid #aebed4;border-radius:9px}
+.actions a:first-child{background:var(--blue);color:white;border-color:transparent}
+.actions a:hover,header nav a:last-child:hover{background:#122743;color:white;text-decoration:none}
+header nav a:last-child{padding:8px 16px}
+section,footer{padding-block:clamp(48px,6vw,90px)}
+#projects{background:#112641;color:white}
+#projects p,footer p{color:#d7e3f2}
+#projects a,#projects small{color:#a6ccff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.grid article{border-top:1px solid #49617e;padding-top:24px}
+.grid h3{margin:10px 0 16px}
+.grid a{display:inline-block;margin:4px 18px 4px 0}
+h2{font-size:clamp(36px,4.6vw,64px);margin:10px 0 38px}
+h3{font-size:clamp(23px,2.1vw,31px);letter-spacing:-.035em}
+.row{display:grid;grid-template-columns:36% 1fr;gap:6vw;border-top:var(--line);padding:30px 0}
+.row p:last-child{margin:0}
+.row small{display:block;margin-top:10px;letter-spacing:.01em;text-transform:none;font-size:1rem}
+strong{color:#142744}
+#computing{background:#edf3fb}
+footer{background:#112641;color:white}
+footer nav{flex-wrap:wrap;margin-top:28px}
+footer a{overflow-wrap:anywhere}
+footer a:hover{color:#a7d6ff}
+@media(max-width:800px){header{gap:12px;flex-wrap:wrap;padding-block:14px}
+nav{gap:14px;font-size:.9rem}
+.brand{font-size:1.45rem}
+main,.row,.grid{grid-template-columns:1fr;gap:22px}
+main{padding-block:36px}
+h1{font-size:17vw}
+.actions a{padding:10px 14px}
+img{aspect-ratio:1/1;max-width:480px;object-position:center 32%}
+.row{padding-block:24px}
+h2{margin-bottom:26px}
+header nav a:last-child{padding:4px 9px}
+}
+@media(max-width:510px){header nav{width:100%;justify-content:space-between;gap:6px}
+header .brand{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+}
+@media print{header,.actions{display:none}
+main,section,footer{padding:12px 0}
+main{grid-template-columns:2fr 1fr}
+h1,h2,h3{font-size:18pt;margin:8px 0}
+.row{padding:10px 0;break-inside:avoid}
+body,main p,.row small{font-size:10pt}
+*{color:black!important;background:white!important}
+}
 </style></head>
-<body id="top"><header><a class="logo" href="#top" aria-label="Maqsood Ahmed home">MA<span>.</span></a><nav><a href="#suparco">SUPARCO</a><a href="#computing">Computing</a><a href="#contact">Contact</a></nav></header>
-<main><div><small>Budapest, Hungary</small><h1>Maqsood<br>Ahmed<span>.</span></h1><p>I’m a Computer Science Engineering student at BME and a former Sub-Engineer at SUPARCO. During my apprenticeship, I helped build a CNC cutting machine. Today I’m learning C and exploring cybersecurity.</p><div class="links"><a href="#suparco">My experience</a><a href="#computing">My studies</a></div></div><figure><img src="portrait.png" alt="Maqsood Ahmed overlooking the Danube in Budapest"></figure></main>
-<section id="suparco"><small>SUPARCO · Pakistan</small><h2>Mechanical engineering experience</h2>
-<div class="row"><div><h3>Sub-Engineer</h3><small>16 April 2026 – 16 July 2026</small></div><p><strong>SUPARCO · Space Electronics (SE) Wing</strong><br>After completing my mechanical engineering apprenticeship, I joined SUPARCO’s Space Electronics wing as a Sub-Engineer.</p></div>
-<div class="row"><div><h3>Mechanical engineering apprentice</h3><small>12 December 2022 – 27 October 2025</small></div><div><p><strong>SUPARCO Institute of Technical Education · Karachi</strong></p><p>I completed an apprenticeship as part of the three-year Diploma in Mechanical Engineering. My training covered CNC turning and milling, mechatronics and pneumatic systems.</p><p>I also worked with AutoCAD, Creo/Pro-E, ANSYS and FluidSIM.</p></div></div>
-<div class="row"><div><h3>3-axis CNC cutting machine</h3><small>Diploma team project</small></div><p>I helped my team design and develop a three-axis CNC cutting machine. The project brought together two parts of my training, mechanical design and computer-controlled machining.</p></div></section>
-<section id="computing"><small>Budapest University of Technology and Economics</small><h2>My path into computer engineering</h2>
-<div class="row"><div><h3>BSc in Computer Science Engineering</h3><small>September 2026 – present</small></div><p>At SUPARCO, I worked with machines that follow programmed instructions. At BME, I’m learning to write programs myself, starting with C. I’m especially interested in software engineering and information security.</p></div>
-<div class="row"><div><h3>Programming practice</h3><small>C and introductory C++</small></div><div><p>I keep my first-semester C exercises in a public GitHub repository so others can follow my progress through the coursework.</p><a href="https://github.com/maqsood-ahmed-mas?tab=repositories">Browse my GitHub repositories</a></div></div>
-<div class="row"><div><h3>Virtual job simulations</h3><small>Forage</small></div><div><p><strong>Mastercard · Cybersecurity</strong><br>I designed a phishing email simulation and interpreted the results. Completed 23 November 2026.</p><p><strong>Datacom · Introduction to Cloud</strong><br>I practiced registering a cloud application and working with a GitHub Actions workflow. Completed 25 November 2026.</p><p><strong>PwC · Cyber Security Consulting</strong><br>In progress</p></div></div>
-<div class="row"><h3>AI coursework</h3><div><p><strong>Generative AI: Introduction and Applications</strong><br>IBM on Coursera · 13 April 2026</p><p>My additional coursework covered prompt engineering and the use of AI for planning, research, writing, data analysis and app development.</p></div></div>
-<div class="row"><h3>Additional background</h3><div><p><strong>Pre-Engineering · Higher Secondary School Certificate, A+</strong><br>Mazhar Muslim Model Higher Secondary School, Ranipur, Pakistan</p><p><strong>Languages</strong><br>Sindhi (native), Urdu (advanced) and English (CEFR B2)</p></div></div></section>
-<footer id="contact"><h2>Get in touch</h2><p>I’m looking for internships, summer schools and hands-on projects in cybersecurity, software engineering and AI.</p><nav><a href="mailto:maqsood2k51214@gmail.com">maqsood2k51214@gmail.com</a><a href="https://www.linkedin.com/in/maqsood-ahmed-770960444/">LinkedIn</a><a href="https://github.com/maqsood-ahmed-mas">GitHub</a><a href="#top">Back to top</a></nav></footer></body></html>
+<body id="top"><header><a class="brand" href="#top" aria-label="Maqsood Ahmed home">MA<span>.</span></a><nav aria-label="Portfolio"><a href="#projects">Projects</a><a href="#suparco">Experience</a><a href="#computing">Studies</a><a href="#contact">Contact</a></nav></header>
+<main><div><small>Budapest, Hungary</small><h1>Maqsood<br>Ahmed<span>.</span></h1><strong>Computer Science Engineering student at BME</strong><p>I started in mechanical engineering, building a CNC cutting machine with my team before working as a Sub-Engineer at SUPARCO. Now I write C programs and study how to keep software and systems secure.</p><p>I’m looking for cybersecurity and software engineering internships in Hungary and across Europe.</p><div class="actions"><a href="#projects">Explore projects</a><a href="mailto:maqsood2k51214@gmail.com">Email me</a></div></div><img src="portrait.png"  alt="Maqsood Ahmed overlooking the Danube in Budapest"></main>
+<section id="projects"><h2>Selected projects</h2><div class="grid"><article><small>C programming · BME</small><h3>Math tools in C</h3><p>My quadratic solver reads three coefficients and uses the discriminant to determine whether a quadratic equation has zero, one or two real roots. A second program calculates the distance between two points from their coordinates.</p><a href="https://github.com/maqsood-ahmed-mas/C-Programming/blob/main/3_parabolic_equation.c">View solver code</a><a href="https://github.com/maqsood-ahmed-mas/C-Programming/blob/main/length_of_line.c">View distance calculator</a></article>
+<article><small>Mechanical engineering · SUPARCO</small><h3>3-axis CNC cutting machine</h3><p>I helped design and develop a three-axis CNC cutting machine as part of my diploma team. The project connected what I’d learned about mechanical design with the way a machine follows programmed instructions.</p><a href="#suparco">See my technical training</a></article></div></section>
+<section id="suparco"><small>SUPARCO · Pakistan</small><h2>Engineering experience</h2>
+<div class="row"><div><h3>Sub-Engineer</h3><small>16 April 2026 – 16 July 2026</small></div><div><p><strong>Space Electronics (SE) Wing</strong><br>Pakistan Space and Upper Atmosphere Research Commission</p><p>I joined the Space Electronics wing after completing my mechanical engineering apprenticeship. My technical background includes engineering drawings, CAD/CAM and CNC manufacturing.</p></div></div>
+<div class="row"><div><h3>Mechanical engineering apprentice</h3><small>12 December 2022 – 27 October 2025</small></div><div><p><strong>SUPARCO Institute of Technical Education · Karachi</strong></p><p>During my three-year mechanical engineering diploma program, I trained in CNC turning and milling, mechatronics and pneumatic systems.</p><p><strong>Engineering tools</strong><br>AutoCAD, Creo Parametric, ANSYS and FluidSIM</p></div></div></section>
+<section id="computing"><small>Budapest University of Technology and Economics</small><h2>Computer engineering at BME</h2>
+<div class="row"><div><h3>BSc in Computer Science Engineering</h3><small>September 2026 – present</small></div><div><p>My first-semester programming practice covers input and output, conditionals, loops and functions in C. I’m also learning about arrays and pointers and have introductory experience with C++.</p><a href="https://github.com/maqsood-ahmed-mas/C-Programming">View my C coursework on GitHub</a></div></div>
+<div class="row"><div><h3>Cybersecurity and cloud</h3><small>Virtual job simulations through Forage</small></div><div><p><strong>Mastercard · Cybersecurity</strong><br>I designed a simulated phishing email and interpreted the results of the exercise. Completed 23 November 2026.</p><p><strong>Datacom · Introduction to Cloud</strong><br>I practiced registering a cloud application and working with a GitHub Actions workflow. Completed 25 November 2026.</p><p><strong>PwC · Cyber Security Consulting</strong><br>In progress</p></div></div>
+<div class="row"><h3>AI coursework</h3><div><p><strong>Generative AI: Introduction and Applications</strong><br>IBM on Coursera · 13 April 2026</p><p>My additional studies include Google coursework and practical uses of AI for research, data analysis and app development.</p></div></div>
+<div class="row"><h3>Additional background</h3><div><p><strong>Higher Secondary School Certificate in Pre-Engineering · A+</strong><br>Mazhar Muslim Model Higher Secondary School, Ranipur, Pakistan</p><p><strong>Languages</strong><br>Sindhi (native), Urdu (advanced) and English (CEFR B2)</p></div></div></section>
+<footer id="contact"><h2>Get in touch</h2><p>Have an internship, summer school or hands-on project in mind? I’m based in Budapest and open to on-site, hybrid and remote opportunities.</p><nav aria-label="Contact links"><a href="mailto:maqsood2k51214@gmail.com">maqsood2k51214@gmail.com</a><a href="https://www.linkedin.com/in/maqsood-ahmed-770960444/">LinkedIn</a><a href="https://github.com/maqsood-ahmed-mas">GitHub</a><a href="#top">Back to top</a></nav></footer></body></html>
